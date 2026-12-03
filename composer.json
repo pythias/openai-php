@@ -1,5 +1,5 @@
 {
-    "name": "pythias/openai-client",
+    "name": "cv001/openai-php",
     "description": "OpenAI PHP is a supercharged PHP API client that allows you to interact with the Open AI API, forked from https://github.com/openai-php/client",
     "keywords": [
         "php",
@@ -26,8 +26,8 @@
         }
     ],
     "require": {
-        "php": "^7.4",
-        "guzzlehttp/guzzle": "^7.5.0"
+        "php": ">=8",
+        "guzzlehttp/guzzle": "^6.5.8|^7.5.0"
     },
     "require-dev": {
         "mockery/mockery": "^1.5",
@@ -62,7 +62,7 @@
     "scripts": {
         "refactor": "rector --debug",
         "test:refactor": "rector --dry-run",
-        "test:types": "phpstan analyse --ansi",
+        "test:types": "phpstan analyse --no-progress",
         "test:unit": "pest --colors=always",
         "test": [
             "@test:refactor",
