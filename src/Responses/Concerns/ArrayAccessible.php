@@ -23,6 +23,7 @@ trait ArrayAccessible {
     /**
      * {@inheritDoc}
      */
+    #[\ReturnTypeWillChange]
     public function offsetGet($offset) {
         return $this->toArray()[$offset];
     }

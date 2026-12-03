@@ -32,6 +32,7 @@ interface Response extends ArrayAccess {
      * @param  TOffsetKey  $offset
      * @return TArray[TOffsetKey]
      */
+    #[\ReturnTypeWillChange]
     public function offsetGet($offset);
 
     /**

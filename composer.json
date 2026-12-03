@@ -26,7 +26,7 @@
         }
     ],
     "require": {
-        "php": ">=7.4",
+        "php": ">=8",
         "guzzlehttp/guzzle": "^6.5.8|^7.5.0"
     },
     "require-dev": {
@@ -62,7 +62,7 @@
     "scripts": {
         "refactor": "rector --debug",
         "test:refactor": "rector --dry-run",
-        "test:types": "phpstan analyse --ansi",
+        "test:types": "phpstan analyse --no-progress",
         "test:unit": "pest --colors=always",
         "test": [
             "@test:refactor",
