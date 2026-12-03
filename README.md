@@ -9,7 +9,7 @@
 
 ## Get Started
 
-> **Requires [PHP 7.4+](https://php.net/releases/)**
+> **Requires [PHP 8+](https://php.net/releases/)**
 
 First, install OpenAI via the [Composer](https://getcomposer.org/) package manager:
 
